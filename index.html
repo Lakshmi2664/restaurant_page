@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- ── SEO & Meta ──────────────────────────────────────── -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Saffron Table — Fine Dining Restaurant</title>
+  <meta name="description" content="Saffron Table offers an elevated dining experience where heritage spices meet modern technique. Reserve your table in the heart of the city." />
+  <meta name="keywords" content="fine dining, restaurant, saffron table, reserve table, tasting menu, chef's table" />
+  <meta name="author" content="Saffron Table" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="Saffron Table — Fine Dining Restaurant" />
+  <meta property="og:description" content="Heritage spices. Modern technique. An unforgettable table." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://safftontable.com" />
+  <link rel="canonical" href="https://saffrontable.com" />
+
+  <!-- ── Fonts ────────────────────────────────────────────── -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+
+  <!-- ── Bootstrap + Icons ────────────────────────────────── -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+
+  <!-- ── Custom CSS ───────────────────────────────────────── -->
+  <link rel="stylesheet" href="css/custom.css" />
+</head>
+
+<body>
+  <!-- ========================================================
+       STICKY NAVBAR
+  ======================================================== -->
+  <nav class="navbar navbar-expand-lg fixed-top" aria-label="Main navigation">
+    <div class="container">
+      <a class="navbar-brand" href="#home">
+        <i class="bi bi-flower1 me-1"></i>Saffron<span> Table</span>
+      </a>
+
+      <div class="d-flex align-items-center gap-2 order-lg-last">
+        <button class="dark-toggle" id="darkToggle" aria-label="Toggle dark mode">
+          <i class="bi bi-moon-fill"></i> Dark
+        </button>
+        <button class="navbar-toggler border-0" type="button"
+          data-bs-toggle="collapse" data-bs-target="#mainNav"
+          aria-controls="mainNav" aria-expanded="false"
+          aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon" style="filter:invert(1)"></span>
+        </button>
+      </div>
+
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+          <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="#testimonials">Reviews</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+        <a href="#contact" class="btn-saffron d-none d-lg-inline-block">Reserve a Table</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ========================================================
+       HERO
+  ======================================================== -->
+  <section id="home" class="hero-section">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-7">
+          <p class="hero-eyebrow">Est. 2001 · Award-Winning Cuisine</p>
+          <h1 class="hero-title">
+            Where Every Dish<br>
+            Tells a <em>Story</em>
+          </h1>
+          <p class="hero-sub">
+            Heritage spices, modern technique, and the warmth of a kitchen
+            that's been perfecting its craft for over two decades.
+          </p>
+          <div class="d-flex flex-wrap gap-3">
+            <a href="#contact" class="btn-saffron">Reserve a Table</a>
+            <a href="#menu" class="btn-outline-light-custom">Explore the Menu</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-scroll-hint">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ========================================================
+       TODAY'S SPECIAL BANNER
+  ======================================================== -->
+  <div id="todays-special" role="complementary" aria-label="Today's special dish">
+    <div class="special-day">Monday's Special</div>
+    <div>
+      <span class="special-name">Loading…</span>
+    </div>
+    <div class="special-desc">—</div>
+  </div>
+
+  <!-- ========================================================
+       ABOUT
+  ======================================================== -->
+  <section id="about" aria-label="About Saffron Table">
+    <div class="container">
+      <div class="row align-items-center">
+        <!-- Image -->
+        <div class="col-lg-5 mb-5 mb-lg-0 fade-up">
+          <div class="about-img-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=700&q=80"
+              alt="Chef plating a dish at Saffron Table kitchen"
+              loading="lazy"
+            />
+            <div class="about-badge">
+              <span class="years">24</span>
+              <span class="label">Years of<br>Excellence</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Text -->
+        <div class="col-lg-7 fade-up">
+          <div class="about-text">
+            <p class="section-eyebrow">Our Story</p>
+            <h2 class="section-title">A Kitchen Born From Passion</h2>
+            <div class="divider-saffron left"></div>
+            <p>
+              Saffron Table began as a family recipe and a single rented kitchen in 2001.
+              Today it's a dining institution — but the heart hasn't changed. Every dish
+              starts with the same question our founder asked on day one:
+              <em>"What would make this table unforgettable?"</em>
+            </p>
+            <p>
+              We source from local farms within 100 km, partner with artisan producers,
+              and bring global technique to regional ingredients. The result is food that
+              feels both grounded and surprising.
+            </p>
+
+            <div class="about-stats">
+              <div class="stat-item">
+                <div class="stat-num">24+</div>
+                <div class="stat-label">Years Open</div>
+              </div>
+              <div class="stat-item">
+                <div class="stat-num">12</div>
+                <div class="stat-label">Awards Won</div>
+              </div>
+              <div class="stat-item">
+                <div class="stat-num">4.9★</div>
+                <div class="stat-label">Avg Rating</div>
+              </div>
+              <div class="stat-item">
+                <div class="stat-num">50k+</div>
+                <div class="stat-label">Happy Guests</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================
+       MENU HIGHLIGHTS
+  ======================================================== -->
+  <section id="menu" aria-label="Menu highlights">
+    <div class="container">
+      <div class="text-center mb-5 fade-up">
+        <p class="section-eyebrow">Curated Selection</p>
+        <h2 class="section-title">Menu Highlights</h2>
+        <div class="divider-saffron"></div>
+      </div>
+
+      <div class="row g-4">
+        <!-- Card 1 -->
+        <div class="col-sm-6 col-lg-3 d-flex fade-up">
+          <article class="menu-card w-100">
+            <img class="menu-card-img"
+              src="https://images.unsplash.com/photo-1544025162-d76694265947?w=500&q=80"
+              alt="Saffron Lamb Shank" loading="lazy" />
+            <div class="menu-card-body">
+              <p class="menu-tag">Signature · Mains</p>
+              <h5>Saffron Lamb Shank</h5>
+              <p>Slow-braised 8 hours with preserved lemon, apricot & rose harissa.</p>
+              <span class="menu-price">₹1,490</span>
+            </div>
+          </article>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="col-sm-6 col-lg-3 d-flex fade-up">
+          <article class="menu-card w-100">
+            <img class="menu-card-img"
+              src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=500&q=80"
+              alt="Garden Mezze Plate" loading="lazy" />
+            <div class="menu-card-body">
+              <p class="menu-tag">Vegetarian · Starters</p>
+              <h5>Garden Mezze Plate</h5>
+              <p>Baba ganoush, labneh, seasonal crudités & warm flatbread.</p>
+              <span class="menu-price">₹750</span>
+            </div>
+          </article>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="col-sm-6 col-lg-3 d-flex fade-up">
+          <article class="menu-card w-100">
+            <img class="menu-card-img"
+              src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=500&q=80"
+              alt="Truffle Risotto" loading="lazy" />
+            <div class="menu-card-body">
+              <p class="menu-tag">Chef's Pick · Mains</p>
+              <h5>Truffle Risotto</h5>
+              <p>Arborio, black truffle shavings, aged Parmigiano & winter herbs.</p>
+              <span class="menu-price">₹1,200</span>
+            </div>
+          </article>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="col-sm-6 col-lg-3 d-flex fade-up">
+          <article class="menu-card w-100">
+            <img class="menu-card-img"
+              src="https://images.unsplash.com/photo-1559847844-5315695dadae?w=500&q=80"
+              alt="Seared Halibut" loading="lazy" />
+            <div class="menu-card-body">
+              <p class="menu-tag">Seafood · Mains</p>
+              <h5>Pan-Seared Halibut</h5>
+              <p>Lemon beurre blanc, asparagus, baby capers & fennel frond.</p>
+              <span class="menu-price">₹1,650</span>
+            </div>
+          </article>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="col-sm-6 col-lg-3 d-flex fade-up">
+          <article class="menu-card w-100">
+            <img class="menu-card-img"
+              src="https://images.unsplash.com/photo-1551024601-bec78aea704b?w=500&q=80"
+              alt="Pistachio Baklava" loading="lazy" />
+            <div class="menu-card-body">
+              <p class="menu-tag">Desserts</p>
+              <h5>Pistachio Baklava Tower</h5>
+              <p>Layered filo, rose-water honey, crushed pistachio & cardamom cream.</p>
+              <span class="menu-price">₹520</span>
+            </div>
+          </article>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="col-sm-6 col-lg-3 d-flex fade-up">
+          <article class="menu-card w-100">
+            <img class="menu-card-img"
+              src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=500&q=80"
+              alt="Spiced Duck Breast" loading="lazy" />
+            <div class="menu-card-body">
+              <p class="menu-tag">Seasonal · Mains</p>
+              <h5>Spiced Duck Breast</h5>
+              <p>Five-spice duck, cherry jus, wilted greens & candied walnuts.</p>
+              <span class="menu-price">₹1,850</span>
+            </div>
+          </article>
+        </div>
+
+        <!-- Card 7 -->
+        <div class="col-sm-6 col-lg-3 d-flex fade-up">
+          <article class="menu-card w-100">
+            <img class="menu-card-img"
+              src="https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?w=500&q=80"
+              alt="Heritage Grain Salad" loading="lazy" />
+            <div class="menu-card-body">
+              <p class="menu-tag">Vegan · Starters</p>
+              <h5>Heritage Grain Salad</h5>
+              <p>Freekeh, pomegranate, roasted beet, smoked almonds & tahini.</p>
+              <span class="menu-price">₹680</span>
+            </div>
+          </article>
+        </div>
+
+        <!-- Card 8 -->
+        <div class="col-sm-6 col-lg-3 d-flex fade-up">
+          <article class="menu-card w-100">
+            <img class="menu-card-img"
+              src="https://images.unsplash.com/photo-1470124182917-cc6e71b22ecc?w=500&q=80"
+              alt="Saffron Panna Cotta" loading="lazy" />
+            <div class="menu-card-body">
+              <p class="menu-tag">Desserts · Signature</p>
+              <h5>Saffron Panna Cotta</h5>
+              <p>Delicate saffron set cream, mango coulis & edible gold leaf.</p>
+              <span class="menu-price">₹490</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================
+       GALLERY
+  ======================================================== -->
+  <section id="gallery" aria-label="Restaurant photo gallery">
+    <div class="container">
+      <div class="text-center mb-5 fade-up">
+        <p class="section-eyebrow">Inside & Plate</p>
+        <h2 class="section-title">A Feast for the Eyes</h2>
+        <div class="divider-saffron"></div>
+        <p class="text-muted" style="max-width:440px;margin:0 auto;">Click any photo to explore in full.</p>
+      </div>
+
+      <div class="gallery-grid fade-up" role="list">
+
+        <div class="gallery-item" role="listitem" tabindex="0"
+          aria-label="Open photo: Restaurant interior" data-bs-toggle="modal" data-bs-target="#galleryModal">
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&q=80"
+               alt="Saffron Table dining room with warm ambient lighting" loading="lazy" />
+          <div class="gallery-overlay"><i class="bi bi-zoom-in"></i></div>
+        </div>
+
+        <div class="gallery-item" role="listitem" tabindex="0"
+          aria-label="Open photo: Chef at work" data-bs-toggle="modal" data-bs-target="#galleryModal">
+          <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?w=800&q=80"
+               alt="Head chef plating with precision" loading="lazy" />
+          <div class="gallery-overlay"><i class="bi bi-zoom-in"></i></div>
+        </div>
+
+        <div class="gallery-item" role="listitem" tabindex="0"
+          aria-label="Open photo: Signature dish" data-bs-toggle="modal" data-bs-target="#galleryModal">
+          <img src="https://images.unsplash.com/photo-1560717845-968823efbee1?w=800&q=80"
+               alt="Saffron lamb shank beautifully plated" loading="lazy" />
+          <div class="gallery-overlay"><i class="bi bi-zoom-in"></i></div>
+        </div>
+
+        <div class="gallery-item" role="listitem" tabindex="0"
+          aria-label="Open photo: Cocktail bar" data-bs-toggle="modal" data-bs-target="#galleryModal">
+          <img src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?w=800&q=80"
+               alt="Craft cocktails at the Saffron Table bar" loading="lazy" />
+          <div class="gallery-overlay"><i class="bi bi-zoom-in"></i></div>
+        </div>
+
+        <div class="gallery-item" role="listitem" tabindex="0"
+          aria-label="Open photo: Desserts" data-bs-toggle="modal" data-bs-target="#galleryModal">
+          <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=800&q=80"
+               alt="Selection of handcrafted desserts" loading="lazy" />
+          <div class="gallery-overlay"><i class="bi bi-zoom-in"></i></div>
+        </div>
+
+        <div class="gallery-item" role="listitem" tabindex="0"
+          aria-label="Open photo: Private dining" data-bs-toggle="modal" data-bs-target="#galleryModal">
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&q=80"
+               alt="Intimate private dining setup" loading="lazy" />
+          <div class="gallery-overlay"><i class="bi bi-zoom-in"></i></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Lightbox Modal -->
+  <div class="modal fade" id="galleryModal" tabindex="-1"
+    aria-label="Gallery image viewer" aria-modal="true" role="dialog">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content">
+        <div class="modal-body">
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close image"></button>
+          <img id="lightboxImg" src="" alt="" style="border-radius:4px;" />
+          <p id="lightboxCaption" style="color:rgba(255,255,255,0.6);font-size:0.82rem;padding:0.6rem 1rem 0;margin:0;"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================
+       TESTIMONIALS
+  ======================================================== -->
+  <section id="testimonials" aria-label="Customer reviews">
+    <div class="container">
+      <div class="text-center mb-5 fade-up">
+        <p class="section-eyebrow">What Guests Say</p>
+        <h2 class="section-title">Stories from the Table</h2>
+        <div class="divider-saffron"></div>
+      </div>
+
+      <div id="testiCarousel" class="carousel slide fade-up" data-bs-ride="carousel" data-bs-interval="5000">
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#testiCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Review 1"></button>
+          <button type="button" data-bs-target="#testiCarousel" data-bs-slide-to="1" aria-label="Review 2"></button>
+          <button type="button" data-bs-target="#testiCarousel" data-bs-slide-to="2" aria-label="Review 3"></button>
+          <button type="button" data-bs-target="#testiCarousel" data-bs-slide-to="3" aria-label="Review 4"></button>
+        </div>
+
+        <div class="carousel-inner pb-5">
+          <!-- Review 1 -->
+          <div class="carousel-item active">
+            <div class="testi-card mx-auto">
+              <div class="testi-stars">★★★★★</div>
+              <p class="testi-quote">
+                "The saffron lamb shank was the single best thing I've eaten in the last five years.
+                The flavour depth, the tenderness — it was like the kitchen was narrating a story in every bite.
+                We came for a birthday dinner and left with a memory for life."
+              </p>
+              <div class="testi-author">
+                <img class="testi-avatar"
+                  src="https://i.pravatar.cc/100?img=47"
+                  alt="Portrait of Meera Krishnan" />
+                <div>
+                  <div class="testi-name">Meera Krishnan</div>
+                  <div class="testi-role">Food writer, Mumbai</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Review 2 -->
+          <div class="carousel-item">
+            <div class="testi-card mx-auto">
+              <div class="testi-stars">★★★★★</div>
+              <p class="testi-quote">
+                "I've dined at Michelin-starred restaurants across three continents.
+                Saffron Table belongs in that company. The service is warm but never
+                intrusive, the wine pairing is inspired, and that panna cotta will haunt
+                me in the best possible way."
+              </p>
+              <div class="testi-author">
+                <img class="testi-avatar"
+                  src="https://i.pravatar.cc/100?img=12"
+                  alt="Portrait of Daniel Okafor" />
+                <div>
+                  <div class="testi-name">Daniel Okafor</div>
+                  <div class="testi-role">Travel blogger, Lagos</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Review 3 -->
+          <div class="carousel-item">
+            <div class="testi-card mx-auto">
+              <div class="testi-stars">★★★★★</div>
+              <p class="testi-quote">
+                "We hosted our company anniversary dinner here for 40 guests.
+                The private dining room was set up flawlessly, the custom menu was
+                exceptional, and every single person left talking about the truffle
+                risotto. The team went above and beyond at every turn."
+              </p>
+              <div class="testi-author">
+                <img class="testi-avatar"
+                  src="https://i.pravatar.cc/100?img=31"
+                  alt="Portrait of Priya Menon" />
+                <div>
+                  <div class="testi-name">Priya Menon</div>
+                  <div class="testi-role">Marketing Director, Bangalore</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Review 4 -->
+          <div class="carousel-item">
+            <div class="testi-card mx-auto">
+              <div class="testi-stars">★★★★☆</div>
+              <p class="testi-quote">
+                "Came in on a quiet Tuesday and had one of those rare evenings where
+                everything just clicks — ambience, food, conversation. The heritage
+                grain salad was a revelation for a vegetarian like me.
+                Absolutely returning for the new seasonal menu."
+              </p>
+              <div class="testi-author">
+                <img class="testi-avatar"
+                  src="https://i.pravatar.cc/100?img=58"
+                  alt="Portrait of Arjun Nair" />
+                <div>
+                  <div class="testi-name">Arjun Nair</div>
+                  <div class="testi-role">Architect, Hyderabad</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <button class="carousel-control-prev" type="button"
+          data-bs-target="#testiCarousel" data-bs-slide="prev" aria-label="Previous review">
+          <i class="bi bi-chevron-left" style="color:var(--saffron);font-size:1.4rem;"></i>
+        </button>
+        <button class="carousel-control-next" type="button"
+          data-bs-target="#testiCarousel" data-bs-slide="next" aria-label="Next review">
+          <i class="bi bi-chevron-right" style="color:var(--saffron);font-size:1.4rem;"></i>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================
+       CONTACT + LOCATION
+  ======================================================== -->
+  <section id="contact" aria-label="Contact and reservation">
+    <div class="container">
+      <div class="text-center mb-5 fade-up">
+        <p class="section-eyebrow">Get in Touch</p>
+        <h2 class="section-title">Reserve Your Table</h2>
+        <div class="divider-saffron"></div>
+      </div>
+
+      <div class="row g-5">
+        <!-- Form column -->
+        <div class="col-lg-6 fade-up">
+          <div class="contact-form-wrap">
+            <form id="contactForm" novalidate aria-label="Reservation enquiry form">
+              <div class="row g-3">
+                <div class="col-12">
+                  <label for="fname" class="form-label">Full Name <span class="text-danger">*</span></label>
+                  <input type="text" id="fname" class="form-control"
+                    placeholder="Your full name" minlength="2" maxlength="60" required />
+                  <div class="invalid-feedback"></div>
+                </div>
+
+                <div class="col-md-6">
+                  <label for="femail" class="form-label">Email <span class="text-danger">*</span></label>
+                  <input type="email" id="femail" class="form-control"
+                    placeholder="you@email.com" required />
+                  <div class="invalid-feedback"></div>
+                </div>
+
+                <div class="col-md-6">
+                  <label for="fphone" class="form-label">Phone</label>
+                  <input type="tel" id="fphone" class="form-control"
+                    placeholder="+91 98765 43210" />
+                  <div class="invalid-feedback"></div>
+                </div>
+
+                <div class="col-md-6">
+                  <label for="fdate" class="form-label">Preferred Date</label>
+                  <input type="date" id="fdate" class="form-control" />
+                </div>
+
+                <div class="col-md-6">
+                  <label for="fguests" class="form-label">Guests</label>
+                  <select id="fguests" class="form-select">
+                    <option value="">Select…</option>
+                    <option>1 person</option>
+                    <option>2 people</option>
+                    <option>3–4 people</option>
+                    <option>5–8 people</option>
+                    <option>9+ (private dining)</option>
+                  </select>
+                </div>
+
+                <div class="col-12">
+                  <label for="fmessage" class="form-label">Message <span class="text-danger">*</span></label>
+                  <textarea id="fmessage" class="form-control" rows="4"
+                    placeholder="Any dietary requirements, special occasions, or requests…"
+                    minlength="10" maxlength="500" required></textarea>
+                  <div class="invalid-feedback"></div>
+                  <div class="d-flex justify-content-end mt-1">
+                    <small id="msgCount" style="color:var(--muted);font-size:0.75rem;">0/500</small>
+                  </div>
+                </div>
+
+                <div class="col-12 mt-2">
+                  <button type="submit" class="btn-saffron w-100" style="padding:0.85rem;">
+                    <i class="bi bi-calendar2-check me-2"></i>Send Reservation Request
+                  </button>
+                </div>
+              </div>
+            </form>
+
+            <!-- Success state -->
+            <div id="formSuccess" class="form-success">
+              <i class="bi bi-check-circle-fill d-block"></i>
+              <h4 style="font-family:'Playfair Display',serif;color:var(--burgundy);">
+                Request Received!
+              </h4>
+              <p style="color:var(--text-sub);">
+                Thank you — our team will confirm your reservation within 2 hours.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Info + Map column -->
+        <div class="col-lg-6 fade-up">
+          <div class="mb-4">
+            <div class="contact-info-item">
+              <div class="contact-icon">
+                <i class="bi bi-geo-alt-fill"></i>
+              </div>
+              <div>
+                <div class="contact-info-label">Address</div>
+                <div class="contact-info-value">
+                  12 Spice Lane, Jubilee Hills,<br>Hyderabad, Telangana 500033
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-info-item">
+              <div class="contact-icon">
+                <i class="bi bi-telephone-fill"></i>
+              </div>
+              <div>
+                <div class="contact-info-label">Phone</div>
+                <div class="contact-info-value">+91 40 2345 6789</div>
+              </div>
+            </div>
+
+            <div class="contact-info-item">
+              <div class="contact-icon">
+                <i class="bi bi-envelope-fill"></i>
+              </div>
+              <div>
+                <div class="contact-info-label">Email</div>
+                <div class="contact-info-value">hello@saffrontable.in</div>
+              </div>
+            </div>
+
+            <div class="contact-info-item">
+              <div class="contact-icon">
+                <i class="bi bi-clock-fill"></i>
+              </div>
+              <div>
+                <div class="contact-info-label">Hours</div>
+                <div class="contact-info-value">
+                  Mon–Fri: 12 pm – 3 pm, 7 pm – 11 pm<br>
+                  Sat–Sun: 11 am – 11 pm
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Google Map embed (Jubilee Hills, Hyderabad) -->
+          <div class="map-wrap">
+            <iframe
+              title="Saffron Table location map"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3806.7048624649!2d78.4071!3d17.4325!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTfCsDI1JzU3LjAiTiA3OMKwMjQnMjUuNiJF!5e0!3m2!1sen!2sin!4v1712345678901!5m2!1sen!2sin"
+              width="100%"
+              height="260"
+              style="border:0;"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================
+       FOOTER
+  ======================================================== -->
+  <footer role="contentinfo">
+    <div class="container">
+      <div class="row g-4">
+        <!-- Brand -->
+        <div class="col-lg-4 mb-3">
+          <div class="footer-brand">
+            <i class="bi bi-flower1 me-1"></i>Saffron Table
+          </div>
+          <p class="footer-tagline">
+            Fine dining rooted in heritage and crafted for the curious palate.
+            Every table is a story waiting to begin.
+          </p>
+          <div class="social-links" aria-label="Social media links">
+            <a href="#" class="social-link" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="social-link" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="social-link" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" class="social-link" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+            <a href="#" class="social-link" aria-label="TripAdvisor"><i class="bi bi-star-fill"></i></a>
+          </div>
+        </div>
+
+        <!-- Quick links -->
+        <div class="col-sm-6 col-lg-2">
+          <p class="footer-heading">Explore</p>
+          <ul class="footer-links">
+            <li><a href="#about">Our Story</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#testimonials">Reviews</a></li>
+            <li><a href="#contact">Reservations</a></li>
+          </ul>
+        </div>
+
+        <!-- Dining options -->
+        <div class="col-sm-6 col-lg-2">
+          <p class="footer-heading">Dining</p>
+          <ul class="footer-links">
+            <li><a href="#">À La Carte</a></li>
+            <li><a href="#">Tasting Menu</a></li>
+            <li><a href="#">Private Dining</a></li>
+            <li><a href="#">Corporate Events</a></li>
+            <li><a href="#">Gift Vouchers</a></li>
+          </ul>
+        </div>
+
+        <!-- Hours -->
+        <div class="col-lg-4">
+          <p class="footer-heading">Opening Hours</p>
+          <ul class="footer-hours">
+            <li>Monday <span>12 pm – 11 pm</span></li>
+            <li>Tuesday <span>12 pm – 11 pm</span></li>
+            <li>Wednesday <span>12 pm – 11 pm</span></li>
+            <li>Thursday <span>12 pm – 11 pm</span></li>
+            <li>Friday <span>12 pm – 12 am</span></li>
+            <li>Saturday <span>11 am – 12 am</span></li>
+            <li>Sunday <span>11 am – 10 pm</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2025 Saffron Table. All rights reserved.</span>
+        <span>
+          <a href="#" style="color:rgba(255,255,255,0.3);margin-right:1rem;">Privacy</a>
+          <a href="#" style="color:rgba(255,255,255,0.3);">Terms</a>
+        </span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Custom JS -->
+  <script src="js/main.js"></script>
+</body>
+</html>
